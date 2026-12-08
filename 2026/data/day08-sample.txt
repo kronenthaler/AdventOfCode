@@ -1,0 +1,3 @@
+Seed: 0123
+Password start: 13
+Password length: 8
